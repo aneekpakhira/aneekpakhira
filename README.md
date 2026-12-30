@@ -30,7 +30,8 @@
 <p align="left">
   <a href="https://www.cprogramming.com/"><img src="https://skillicons.dev/icons?i=c" height="45" alt="C"/></a>
   <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="45" alt="C++"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript"/></a>
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="45" alt="Python"/></a>
+  
 </p>
 
 ### 🌐 Web Development
@@ -38,8 +39,7 @@
 <p align="left">
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="45" alt="HTML5"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="45" alt="CSS3"/></a>
-  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" height="45" alt="Node.js"/></a>
-  <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" height="45" alt="Express.js"/></a>
+ <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="45" alt="JavaScript"/></a>
 </p>
 
 ### ⚙️ Tools & Infrastructure
